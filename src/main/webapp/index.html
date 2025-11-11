@@ -1,0 +1,34 @@
+<!--
+ * Autor: Cristian Arias
+ * Fecha y version: 10/11/2025  |  Version: 1.0
+ * Descripcion: Pagina principal del sistema que muestra enlaces hacia
+ * las secciones de manejo de cabeceros, listado de productos y login.
+ * Utiliza la hoja de estilos ubicada en "css/estilos.css" para su diseno visual.
+-->
+
+<!DOCTYPE html> <!-- Define el tipo de documento HTML5 -->
+<html lang="es"> <!-- Indica que el contenido esta en idioma espanol -->
+<head>
+    <meta charset="UTF-8"> <!-- Define la codificacion de caracteres UTF-8 -->
+    <title>Manejo de cabeceros</title> <!-- Titulo que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/estilos.css"> <!-- Enlace a la hoja de estilos externa -->
+</head>
+<body> <!-- Inicio del cuerpo de la pagina -->
+
+<!-- Contenedor principal que agrupa el contenido central -->
+<div class="contenedor">
+    <!-- Titulo principal de la pagina -->
+    <h1>Manejo de cabeceros</h1>
+
+    <!-- Enlace que redirige a la seccion para mostrar los cabeceros HTTP -->
+    <a href="/manejoDeCookies/cabeceros-request" class="boton">Mostrar cabeceros</a>
+
+    <!-- Enlace que redirige al servlet que muestra el listado de productos -->
+    <a href="/manejoDeCookies/producto.xls" class="boton">Ir a productos</a>
+
+    <!-- Enlace que redirige al formulario de inicio de sesion -->
+    <a href="/manejoDeCookies/login.jsp" class="boton">Login</a>
+</div>
+
+</body> <!-- Fin del cuerpo -->
+</html> <!-- Fin del documento HTML -->

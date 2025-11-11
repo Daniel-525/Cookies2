@@ -1,0 +1,152 @@
+/*
+ * Autor: Cristian Arias
+ * Fecha y version: 10/11/2025  |  Version: 1.0
+ * Descripcion: Hoja de estilos CSS general para las paginas del sistema.
+ * Contiene las reglas necesarias para definir la apariencia visual
+ * de los elementos HTML como el cuerpo, tablas, formularios, botones y enlaces.
+ */
+
+/* Define el estilo general de la pagina */
+body {
+    /* Fuente principal utilizada en el sistema */
+    font-family: Arial, sans-serif;
+    /* Color de fondo gris claro */
+    background-color: #f5f5f5;
+    /* Elimina margenes por defecto del navegador */
+    margin: 0;
+    /* Elimina el relleno por defecto del navegador */
+    padding: 0;
+}
+
+/* Contenedor principal que agrupa todo el contenido */
+.contenedor {
+    /* El ancho ocupa el 90% del espacio disponible */
+    width: 90%;
+    /* El ancho maximo permitido es de 800 pixeles */
+    max-width: 800px;
+    /* Centra el contenedor horizontalmente con margen superior e inferior */
+    margin: 40px auto;
+    /* Fondo blanco para resaltar el contenido */
+    background-color: white;
+    /* Espaciado interno del contenedor */
+    padding: 20px 30px;
+    /* Bordes redondeados */
+    border-radius: 10px;
+    /* Agrega sombra para efecto de profundidad */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo aplicado al titulo principal de la pagina */
+h1 {
+    /* Centra el texto horizontalmente */
+    text-align: center;
+    /* Define el color del texto */
+    color: #333;
+}
+
+/* Define el estilo para las tablas */
+.tabla {
+    /* La tabla ocupa todo el ancho del contenedor */
+    width: 100%;
+    /* Elimina espacios entre los bordes de las celdas */
+    border-collapse: collapse;
+    /* Espacio superior respecto a otros elementos */
+    margin-top: 20px;
+}
+
+/* Define los estilos para las celdas y cabeceras de la tabla */
+.tabla th, .tabla td {
+    /* Borde gris claro para cada celda */
+    border: 1px solid #ddd;
+    /* Espaciado interno del contenido */
+    padding: 10px;
+    /* Centra el texto dentro de cada celda */
+    text-align: center;
+}
+
+/* Define el color del encabezado de la tabla */
+.tabla th {
+    /* Fondo azul para las cabeceras */
+    background-color: #007bff;
+    /* Texto blanco sobre el fondo azul */
+    color: white;
+}
+
+/* Aplica color alterno a las filas pares de la tabla */
+.tabla tr:nth-child(even) {
+    /* Fondo gris claro para mejorar la legibilidad */
+    background-color: #f2f2f2;
+}
+
+/* Estilos para las etiquetas de texto en formularios */
+label {
+    /* La etiqueta ocupa toda la linea */
+    display: block;
+    /* Alinea el texto hacia la izquierda */
+    text-align: left;
+    /* Aplica negrita al texto */
+    font-weight: bold;
+    /* Espacio inferior entre la etiqueta y el campo */
+    margin-bottom: 5px;
+}
+
+/* Estilos para los campos de texto y contrasena */
+input[type="text"],
+input[type="password"] {
+    /* Ocupan todo el ancho del contenedor */
+    width: 100%;
+    /* Espaciado interno del campo */
+    padding: 10px;
+    /* Espacio inferior entre campos */
+    margin-bottom: 15px;
+    /* Borde gris claro */
+    border: 1px solid #ccc;
+    /* Bordes redondeados */
+    border-radius: 5px;
+}
+
+/* Estilos para botones, enlaces con clase boton y envio de formularios */
+input[type="submit"],
+button,
+a.boton {
+    /* Fondo azul principal */
+    background-color: #007bff;
+    /* Texto blanco */
+    color: white;
+    /* Espaciado interno del boton */
+    padding: 10px 15px;
+    /* Sin borde */
+    border: none;
+    /* Bordes redondeados */
+    border-radius: 5px;
+    /* Elimina subrayado del texto en enlaces */
+    text-decoration: none;
+    /* Aplica negrita al texto */
+    font-weight: bold;
+    /* Muestra el cursor de mano al pasar el raton */
+    cursor: pointer;
+    /* Se comporta como elemento en linea con bloque */
+    display: inline-block;
+}
+
+/* Efecto visual cuando el usuario pasa el raton sobre los botones o enlaces */
+input[type="submit"]:hover,
+button:hover,
+a.boton:hover {
+    /* Cambia a un tono mas oscuro de azul */
+    background-color: #0056b3;
+}
+
+/* Estilo general para los enlaces */
+a {
+    /* Define el color azul base */
+    color: #007bff;
+    /* Elimina el subrayado */
+    text-decoration: none;
+}
+
+/* Efecto visual al pasar el raton sobre los enlaces */
+a:hover {
+    /* Agrega subrayado al texto */
+    text-decoration: underline;
+}
